@@ -17,7 +17,7 @@
 - 📫 How to reach me **msaid@mcc@edu**
 
 - ⚡ Fun fact **A programmers frustrations are the computer's politics. **
-
+[![crates.io version](https://img.shields.io/crates/v/serde.svg)](https://crates.io/crates/serde)
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://github.com/mahirsaid" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="mahirsaid" height="30" width="40" /></a>
