@@ -21,6 +21,7 @@
 [![crates.io version](https://img.shields.io/crates/v/serde.svg)](https://crates.io/crates/serde)
 [![crates.io version](https://img.shields.io/crates/v/zip.svg)](https://crates.io/crates/zip)
 [![crates.io version](https://img.shields.io/crates/v/tauri.svg)](https://crates.io/crates/tauri)
+[![llama.cpp version](https://img.shields.io/crates/v/tauri.svg)](https://llama-cpp.com/)
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://github.com/mahirsaid" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="mahirsaid" height="30" width="40" /></a>
